@@ -1,2 +1,2 @@
 # CPE201A_Garcia
-This repository is only for CPE201A
+This repo is created for cpe201a
